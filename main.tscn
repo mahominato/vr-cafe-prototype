@@ -72,23 +72,12 @@ light_energy = 2.778
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.958275, 1.32577, 0.0611587)
 
 [node name="PickableObject2" parent="cafe" instance=ExtResource("3_pqeqh")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.76037, 1.32577, 0.0658541)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.76037, 1.32577, -0.406086)
 
 [node name="XROrigin3D" parent="." instance=ExtResource("3_chc1m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.29228, 1.6381, 0.794736)
 
 [node name="Viewport2Din3D" parent="." instance=ExtResource("5_xq5gg")]
-transform = Transform2D(1, 0, 0, 1, 0, 0)
-script = ExtResource("6_7rlvg")
-scene = ExtResource("6_tiljl")
-scene_properties_keys = PackedStringArray("canvas_laye1r.gd", "Node", "_import_path", "unique_name_in_owner", "Process", "process_mode", "process_priority", "process_physics_priority", "Thread Group", "process_thread_group", "Editor Description", "editor_description", "CanvasLayer", "Layer", "layer", "visible", "Transform", "offset", "rotation", "scale", "transform", "", "Follow Viewport", "follow_viewport_enabled", "follow_viewport_scale", "script", "canvas_laye1r.gd")
-layer = 1
-offset = Vector2(0, 0)
-rotation = 0.0
-scale = Vector2(1, 1)
-transform = Transform2D(1, 0, 0, 1, 0, 0)
-follow_viewport_enabled = false
-follow_viewport_scale = 1.0
 script = ExtResource("6_7rlvg")
 
 [node name="CanvasLayer" parent="." instance=ExtResource("6_tiljl")]
