@@ -47,6 +47,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0357955, 0, 0.0387418)
 [node name="CollisionShape3D" type="CollisionShape3D" parent="cafe/Sketchfab_model/374a94c481a840be9ec8d184af1b8566_fbx/RootNode/pCube1/pCube1_���_0/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_lc46f")
 
+[node name="pPyramid1_�����_0" parent="cafe/Sketchfab_model/374a94c481a840be9ec8d184af1b8566_fbx/RootNode/group4/pPyramid1" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.24842, 0, 0)
+
 [node name="StaticBody3D" type="StaticBody3D" parent="cafe/Sketchfab_model/374a94c481a840be9ec8d184af1b8566_fbx/RootNode/pCube9/pCube9_����_0" index="0"]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="cafe/Sketchfab_model/374a94c481a840be9ec8d184af1b8566_fbx/RootNode/pCube9/pCube9_����_0/StaticBody3D"]
