@@ -74,9 +74,6 @@ light_energy = 2.778
 [node name="PickableObject" parent="cafe" instance=ExtResource("3_pqeqh")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.958275, 1.32577, 0.0611587)
 
-[node name="PickableObject3" parent="cafe" instance=ExtResource("3_pqeqh")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.30172, 1.32577, -0.52504)
-
 [node name="PickableObject2" parent="cafe" instance=ExtResource("3_pqeqh")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.76037, 1.32577, -0.406086)
 
