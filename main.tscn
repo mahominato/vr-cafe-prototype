@@ -78,12 +78,13 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.76037, 1.32577, -0.406086)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.29228, 1.6381, 0.794736)
 
 [node name="Viewport2Din3D" parent="." instance=ExtResource("5_xq5gg")]
+transform = Transform3D(0.374607, 0, -0.927184, 0, 1, 0, 0.927184, 0, 0.374607, 4.37733, 1.85764, 0.790756)
 script = ExtResource("6_7rlvg")
 
 [node name="CanvasLayer" parent="." instance=ExtResource("6_tiljl")]
 
 [node name="pih" parent="." instance=ExtResource("7_lyual")]
-transform = Transform3D(0.376531, 0, 0.926404, 0, 1, 0, -0.926404, 0, 0.376531, -0.543648, 0.00346053, 0.925111)
+transform = Transform3D(0.76543, -0.0117458, 0.643412, 0.0089912, 0.999931, 0.00755791, -0.643456, 0, 0.765483, -0.0446712, 0.00346053, 0.925111)
 
 [node name="Skeleton3D" parent="pih/Sketchfab_model/idle project_fbx/Object_2/RootNode/Armature/Object_6" index="0"]
 bones/1/rotation = Quaternion(0.707107, 8.42937e-08, 8.42937e-08, 0.707107)
