@@ -1,0 +1,37 @@
+[gd_scene load_steps=7 format=3 uid="uid://dojalqq54t3sa"]
+
+[ext_resource type="PackedScene" uid="uid://bq86r4yll8po" path="res://addons/godot-xr-tools/hands/scenes/lowpoly/left_fullglove_low.tscn" id="1_yaesy"]
+[ext_resource type="PackedScene" uid="uid://xqimcf20s2jp" path="res://addons/godot-xr-tools/hands/scenes/lowpoly/right_fullglove_low.tscn" id="2_7hggv"]
+[ext_resource type="PackedScene" uid="uid://b4ysuy43poobf" path="res://addons/godot-xr-tools/functions/function_pickup.tscn" id="2_ayuts"]
+[ext_resource type="PackedScene" uid="uid://diyu06cw06syv" path="res://addons/godot-xr-tools/player/player_body.tscn" id="4_jlkvt"]
+[ext_resource type="PackedScene" uid="uid://cqhw276realc" path="res://addons/godot-xr-tools/functions/function_pointer.tscn" id="4_xk4fj"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_aqxr7"]
+
+[node name="XROrigin3D" type="XROrigin3D"]
+
+[node name="XRCamera3D" type="XRCamera3D" parent="."]
+
+[node name="leftHand" type="XRController3D" parent="."]
+tracker = &"left_hand"
+
+[node name="LeftHand" parent="leftHand" instance=ExtResource("1_yaesy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0225981, 0, 0)
+
+[node name="FunctionPickup" parent="leftHand" instance=ExtResource("2_ayuts")]
+
+[node name="rightHand" type="XRController3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0613144, 0, 0)
+tracker = &"right_hand"
+
+[node name="RightHand" parent="rightHand" instance=ExtResource("2_7hggv")]
+
+[node name="FunctionPickup" parent="rightHand" instance=ExtResource("2_ayuts")]
+
+[node name="FunctionPointer" parent="rightHand" instance=ExtResource("4_xk4fj")]
+
+[node name="PlayerBody" parent="." instance=ExtResource("4_jlkvt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.115697)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PlayerBody"]
+shape = SubResource("CapsuleShape3D_aqxr7")

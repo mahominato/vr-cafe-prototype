@@ -1,0 +1,40 @@
+[gd_scene load_steps=3 format=3 uid="uid://cr2eyagyq50wm"]
+
+[ext_resource type="Script" path="res://canvas_laye1r.gd" id="1_yu41k"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dh4v6"]
+
+[node name="CanvasLayer" type="CanvasLayer"]
+script = ExtResource("1_yu41k")
+
+[node name="Panel" type="Panel" parent="."]
+offset_left = -2.0
+offset_top = -3.0
+offset_right = 289.0
+offset_bottom = 191.0
+
+[node name="Button" type="Button" parent="Panel"]
+layout_mode = 0
+offset_left = 55.0
+offset_top = 24.0
+offset_right = 237.0
+offset_bottom = 101.0
+theme_override_font_sizes/font_size = 25
+text = "play
+"
+
+[node name="Button2" type="Button" parent="Panel"]
+layout_mode = 0
+offset_left = 57.0
+offset_top = 98.0
+offset_right = 239.0
+offset_bottom = 175.0
+theme_override_font_sizes/font_size = 25
+text = "quit
+"
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_dh4v6")
+
+[connection signal="pressed" from="Panel/Button" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="Panel/Button" to="." method="_on_button_pressed"]

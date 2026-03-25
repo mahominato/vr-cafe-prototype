@@ -1,0 +1,118 @@
+[gd_scene load_steps=14 format=3 uid="uid://b2gs16uqu3ps"]
+
+[ext_resource type="Script" path="res://main.gd" id="1_5rukl"]
+[ext_resource type="PackedScene" uid="uid://d364kh17321w7" path="res://cafe_inside.glb" id="1_o2kia"]
+[ext_resource type="PackedScene" uid="uid://dojalqq54t3sa" path="res://xr_origin.tscn" id="3_chc1m"]
+[ext_resource type="PackedScene" uid="uid://hp3sf0b73dnv" path="res://pickablecup.tscn" id="3_pqeqh"]
+[ext_resource type="PackedScene" uid="uid://clujaf3u776a3" path="res://addons/godot-xr-tools/objects/viewport_2d_in_3d.tscn" id="5_xq5gg"]
+[ext_resource type="Script" path="res://canvas_laye1r.gd" id="6_7rlvg"]
+[ext_resource type="PackedScene" uid="uid://cr2eyagyq50wm" path="res://canvas_laye1r.tscn" id="6_tiljl"]
+[ext_resource type="PackedScene" uid="uid://wxs5h50kk34w" path="res://pig_character__idle_animation_stylized_3d.glb" id="7_lyual"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_xkaeb"]
+sky_horizon_color = Color(0.64625, 0.65575, 0.67075, 1)
+ground_horizon_color = Color(0.64625, 0.65575, 0.67075, 1)
+
+[sub_resource type="Sky" id="Sky_mvo5j"]
+sky_material = SubResource("ProceduralSkyMaterial_xkaeb")
+
+[sub_resource type="Environment" id="Environment_p33ox"]
+background_mode = 2
+sky = SubResource("Sky_mvo5j")
+tonemap_mode = 2
+glow_enabled = true
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_lc46f"]
+data = PackedVector3Array(-25, -25, 24.9992, 39.9838, 25, 24.9992, 39.9838, -25, 24.9992, -25, -25, 24.9992, -25, 25, 24.9992, 39.9838, 25, 24.9992, -25, 25, 24.9992, 39.9838, 25, -25, 39.9838, 25, 24.9992, -25, 25, 24.9992, -25, 25, -25, 39.9838, 25, -25, -25, 25, -25, 39.9838, -25, -25, 39.9838, 25, -25, -25, 25, -25, -25, -25, -25, 39.9838, -25, -25, -25, -25, -25, 39.9838, -25, 24.9992, 39.9838, -25, -25, -25, -25, -25, -25, -25, 24.9992, 39.9838, -25, 24.9992, 39.9838, -25, 24.9992, 39.9838, 25, -25, 39.9838, -25, -25, 39.9838, -25, 24.9992, 39.9838, 25, 24.9992, 39.9838, 25, -25, -25, -25, -25, -25, 25, 24.9992, -25, -25, 24.9992, -25, -25, -25, -25, 25, -25, -25, 25, 24.9992)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_ojwb1"]
+data = PackedVector3Array(-21.862, 24.9992, 24.9992, 21.8612, -25, 24.9992, -21.862, -25, 24.9992, -21.862, 24.9992, 24.9992, 21.8612, 24.9992, 24.9992, 21.8612, -25, 24.9992, -21.862, -25, -25, 21.8612, 24.9992, -25, -21.862, 24.9992, -25, -21.862, -25, -25, 21.8612, -25, -25, 21.8612, 24.9992, -25, 25, 24.9992, 23.4405, 25, -25, -23.4413, 25, -25, 23.4405, 25, 24.9992, 23.4405, 25, 24.9992, -23.4413, 25, -25, -23.4413, -25, 24.9992, -23.4413, -25, -25, 23.4405, -25, -25, -23.4413, -25, 24.9992, -23.4413, -25, 24.9992, 23.4405, -25, -25, 23.4405, -24.5491, 24.9992, 23.9822, -22.9522, -25, 24.7749, -24.5491, -25, 23.9822, -24.5491, 24.9992, 23.9822, -22.9522, 24.9992, 24.7749, -22.9522, -25, 24.7749, 22.9515, 24.9992, 24.7749, 24.5483, -25, 23.9822, 22.9515, -25, 24.7749, 22.9515, 24.9992, 24.7749, 24.5483, 24.9992, 23.9822, 24.5483, -25, 23.9822, -24.5491, -25, -23.983, -22.9522, 24.9992, -24.7765, -24.5491, 24.9992, -23.983, -24.5491, -25, -23.983, -22.9522, -25, -24.7765, -22.9522, 24.9992, -24.7765, 22.9515, -25, -24.7765, 24.5483, 24.9992, -23.983, 22.9515, 24.9992, -24.7765, 22.9515, -25, -24.7765, 24.5483, -25, -23.983, 24.5483, 24.9992, -23.983, -25, -25, 23.4405, -24.5491, 24.9992, 23.9822, -24.5491, -25, 23.9822, -25, -25, 23.4405, -25, 24.9992, 23.4405, -24.5491, 24.9992, 23.9822, -22.9522, -25, 24.7749, -21.862, 24.9992, 24.9992, -21.862, -25, 24.9992, -22.9522, -25, 24.7749, -22.9522, 24.9992, 24.7749, -21.862, 24.9992, 24.9992, 21.8612, -25, 24.9992, 22.9515, 24.9992, 24.7749, 22.9515, -25, 24.7749, 21.8612, -25, 24.9992, 21.8612, 24.9992, 24.9992, 22.9515, 24.9992, 24.7749, 24.5483, -25, 23.9822, 25, 24.9992, 23.4405, 25, -25, 23.4405, 24.5483, -25, 23.9822, 24.5483, 24.9992, 23.9822, 25, 24.9992, 23.4405, -25, 24.9992, -23.4413, -24.5491, -25, -23.983, -24.5491, 24.9992, -23.983, -25, 24.9992, -23.4413, -25, -25, -23.4413, -24.5491, -25, -23.983, -22.9522, 24.9992, -24.7765, -21.862, -25, -25, -21.862, 24.9992, -25, -22.9522, 24.9992, -24.7765, -22.9522, -25, -24.7765, -21.862, -25, -25, 21.8612, 24.9992, -25, 22.9515, -25, -24.7765, 22.9515, 24.9992, -24.7765, 21.8612, 24.9992, -25, 21.8612, -25, -25, 22.9515, -25, -24.7765, 24.5483, 24.9992, -23.983, 25, -25, -23.4413, 25, 24.9992, -23.4413, 24.5483, 24.9992, -23.983, 24.5483, -25, -23.983, 25, -25, -23.4413, -1.8337, 13.1643, -0.7877, -24.2416, -25, -24.2073, -24.6208, -25, -23.983, -24.6208, -25, -23.983, -25, -25, -23.4413, -1.8337, 13.1643, -0.7877, -25, -25, -23.4413, -25, -25, 23.4405, -1.8337, 13.1643, -0.7877, -25, -25, 23.4405, -24.6208, -25, 23.9822, -1.8337, 13.1643, -0.7877, -24.6208, -25, 23.9822, -24.2416, -25, 24.2065, -1.8337, 13.1643, -0.7877, -24.2416, -25, 24.2065, -1.8337, 13.1643, 0.787, -1.8337, 13.1643, -0.7877, -1.8337, 13.1643, 0.787, -24.2416, -25, 24.2065, -22.9355, -25, 24.8016, -22.9355, -25, 24.8016, -21.862, -25, 24.9992, -1.8337, 13.1643, 0.787, -21.862, -25, 24.9992, 21.8612, -25, 24.9992, -1.8337, 13.1643, 0.787, 21.8612, -25, 24.9992, 1.833, 13.1643, 0.787, -1.8337, 13.1643, 0.787, 21.8612, -25, 24.9992, 24.2409, -25, 24.2065, 1.833, 13.1643, 0.787, 21.8612, -25, 24.9992, 22.9347, -25, 24.8016, 24.2409, -25, 24.2065, -22.9355, -25, -24.8024, -24.2416, -25, -24.2073, -1.8337, 13.1643, -0.7877, -1.8337, 13.1643, -0.7877, -21.862, -25, -25, -22.9355, -25, -24.8024, -1.8337, 13.1643, -0.7877, 21.8612, -25, -25, -21.862, -25, -25, -1.8337, 13.1643, -0.7877, 1.833, 13.1643, -0.7877, 21.8612, -25, -25, 1.833, 13.1643, -0.7877, 24.2409, -25, -24.2073, 21.8612, -25, -25, 24.2409, -25, -24.2073, 22.9347, -25, -24.8024, 21.8612, -25, -25, 1.833, 13.1643, 0.787, 24.2409, -25, 24.2065, 24.6201, -25, 23.9822, 24.6201, -25, 23.9822, 25, -25, 23.4405, 1.833, 13.1643, 0.787, 25, -25, 23.4405, 25, -25, -23.4413, 1.833, 13.1643, 0.787, 25, -25, -23.4413, 24.6201, -25, -23.983, 1.833, 13.1643, 0.787, 24.6201, -25, -23.983, 24.2409, -25, -24.2073, 1.833, 13.1643, 0.787, 24.2409, -25, -24.2073, 1.833, 13.1643, -0.7877, 1.833, 13.1643, 0.787, -22.9522, 24.9992, -24.7765, -21.862, 24.9992, -25, 21.8612, 24.9992, -25, 21.8612, 24.9992, -25, 22.9515, 24.9992, -24.7765, -22.9522, 24.9992, -24.7765, 22.9515, 24.9992, -24.7765, -24.5491, 24.9992, -23.983, -22.9522, 24.9992, -24.7765, 22.9515, 24.9992, -24.7765, 24.5483, 24.9992, -23.983, -24.5491, 24.9992, -23.983, 24.5483, 24.9992, -23.983, -25, 24.9992, -23.4413, -24.5491, 24.9992, -23.983, 24.5483, 24.9992, -23.983, 25, 24.9992, -23.4413, -25, 24.9992, -23.4413, 25, 24.9992, -23.4413, -25, 24.9992, 23.4405, -25, 24.9992, -23.4413, 25, 24.9992, -23.4413, 25, 24.9992, 23.4405, -25, 24.9992, 23.4405, 25, 24.9992, 23.4405, -24.5491, 24.9992, 23.9822, -25, 24.9992, 23.4405, 25, 24.9992, 23.4405, 24.5483, 24.9992, 23.9822, -24.5491, 24.9992, 23.9822, 24.5483, 24.9992, 23.9822, -22.9522, 24.9992, 24.7749, -24.5491, 24.9992, 23.9822, 24.5483, 24.9992, 23.9822, 22.9515, 24.9992, 24.7749, -22.9522, 24.9992, 24.7749, 22.9515, 24.9992, 24.7749, -21.862, 24.9992, 24.9992, -22.9522, 24.9992, 24.7749, 22.9515, 24.9992, 24.7749, 21.8612, 24.9992, 24.9992, -21.862, 24.9992, 24.9992)
+
+[node name="Main" type="Node3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.106143, 0.324148, 0.00179291)
+script = ExtResource("1_5rukl")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_p33ox")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.866023, -0.433016, 0.250001, 0, 0.499998, 0.866027, -0.500003, 0.749999, -0.43301, 0, 0, 0)
+shadow_enabled = true
+
+[node name="cafe" parent="." instance=ExtResource("1_o2kia")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0357955, 0, 0.0387418)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="cafe/Sketchfab_model/374a94c481a840be9ec8d184af1b8566_fbx/RootNode/pCube1/pCube1_���_0" index="0"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="cafe/Sketchfab_model/374a94c481a840be9ec8d184af1b8566_fbx/RootNode/pCube1/pCube1_���_0/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_lc46f")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="cafe/Sketchfab_model/374a94c481a840be9ec8d184af1b8566_fbx/RootNode/pCube9/pCube9_����_0" index="0"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="cafe/Sketchfab_model/374a94c481a840be9ec8d184af1b8566_fbx/RootNode/pCube9/pCube9_����_0/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_ojwb1")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="cafe"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.183709, 3.25136, 1.37879)
+light_energy = 2.778
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="cafe"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.389065, 3.25136, -1.24852)
+light_energy = 2.778
+
+[node name="OmniLight3D3" type="OmniLight3D" parent="cafe"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.44799, 3.25136, -1.24852)
+light_energy = 2.778
+
+[node name="OmniLight3D4" type="OmniLight3D" parent="cafe"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.44799, 3.25136, 1.35439)
+light_energy = 2.778
+
+[node name="PickableObject" parent="cafe" instance=ExtResource("3_pqeqh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.958275, 1.32577, 0.0611587)
+
+[node name="PickableObject2" parent="cafe" instance=ExtResource("3_pqeqh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.76037, 1.32577, 0.0658541)
+
+[node name="XROrigin3D" parent="." instance=ExtResource("3_chc1m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.29228, 1.6381, 0.794736)
+
+[node name="Viewport2Din3D" parent="." instance=ExtResource("5_xq5gg")]
+transform = Transform2D(1, 0, 0, 1, 0, 0)
+script = ExtResource("6_7rlvg")
+scene = ExtResource("6_tiljl")
+scene_properties_keys = PackedStringArray("canvas_laye1r.gd", "Node", "_import_path", "unique_name_in_owner", "Process", "process_mode", "process_priority", "process_physics_priority", "Thread Group", "process_thread_group", "Editor Description", "editor_description", "CanvasLayer", "Layer", "layer", "visible", "Transform", "offset", "rotation", "scale", "transform", "", "Follow Viewport", "follow_viewport_enabled", "follow_viewport_scale", "script", "canvas_laye1r.gd")
+layer = 1
+offset = Vector2(0, 0)
+rotation = 0.0
+scale = Vector2(1, 1)
+transform = Transform2D(1, 0, 0, 1, 0, 0)
+follow_viewport_enabled = false
+follow_viewport_scale = 1.0
+script = ExtResource("6_7rlvg")
+
+[node name="CanvasLayer" parent="." instance=ExtResource("6_tiljl")]
+
+[node name="pih" parent="." instance=ExtResource("7_lyual")]
+transform = Transform3D(0.376531, 0, 0.926404, 0, 1, 0, -0.926404, 0, 0.376531, -0.543648, 0.00346053, 0.925111)
+
+[node name="Skeleton3D" parent="pih/Sketchfab_model/idle project_fbx/Object_2/RootNode/Armature/Object_6" index="0"]
+bones/1/rotation = Quaternion(0.707107, 8.42937e-08, 8.42937e-08, 0.707107)
+bones/2/rotation = Quaternion(6.55324e-08, -6.04458e-08, -0.838814, 0.544417)
+bones/3/rotation = Quaternion(3.5517e-08, 2.61657e-07, -0.370688, 0.928757)
+bones/4/rotation = Quaternion(1.53159e-07, -6.06171e-08, -0.25601, 0.966674)
+bones/6/rotation = Quaternion(0.0171524, -3.59763e-09, -2.70904e-08, 0.999853)
+bones/8/rotation = Quaternion(-1.96695e-07, -2.97294e-08, 0.841125, 0.54084)
+bones/8/scale = Vector3(1, 1, 1)
+bones/9/rotation = Quaternion(1.43653e-08, -3.34011e-07, 0.408876, 0.91259)
+bones/10/rotation = Quaternion(1.40869e-07, 6.92545e-08, 0.211551, 0.977367)
+bones/12/rotation = Quaternion(-0.136652, 0.136652, -0.693777, 0.693777)
+bones/13/rotation = Quaternion(-0.550108, 3.58045e-08, 9.54656e-08, 0.835093)
+bones/15/rotation = Quaternion(-0.136652, -0.136652, 0.693777, 0.693777)
+bones/16/rotation = Quaternion(-0.550108, -3.58045e-08, -9.54656e-08, 0.835093)
+
+[node name="Object_12" parent="pih/Sketchfab_model/idle project_fbx/Object_2/RootNode/Armature/Object_6/Skeleton3D" index="3"]
+transform = Transform3D(0.98069, -0.19557, -2.33137e-08, 0.19557, 0.98069, -2.30198e-09, 2.33137e-08, -2.30195e-09, 1, 0, 0, 0)
+
+[editable path="cafe"]
+[editable path="pih"]

@@ -1,0 +1,23 @@
+[gd_scene load_steps=5 format=3 uid="uid://bfcr2ncncio53"]
+
+[ext_resource type="Script" path="res://RigidBody3D.gd" id="1_tbrid"]
+[ext_resource type="PackedScene" uid="uid://gc86hjajuxrl" path="res://cup_of_coffee.glb" id="2_tday6"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_vok5j"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_bckrt"]
+
+[node name="RigidBody3D" type="RigidBody3D"]
+transform = Transform3D(1.015, 0, 0, 0, 1.015, 0, 0, 0, 1.015, 0, 0.157817, 0)
+script = ExtResource("1_tbrid")
+
+[node name="Sketchfab_Scene" parent="." instance=ExtResource("2_tday6")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+visible = false
+shape = SubResource("CapsuleShape3D_vok5j")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.116818, 0)
+visible = false
+mesh = SubResource("CapsuleMesh_bckrt")

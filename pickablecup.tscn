@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://hp3sf0b73dnv"]
+
+[ext_resource type="Script" path="res://addons/godot-xr-tools/objects/pickable.gd" id="1_byrfx"]
+[ext_resource type="PackedScene" uid="uid://gc86hjajuxrl" path="res://cup_of_coffee.glb" id="2_as3i3"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_r80f3"]
+height = 0.370443
+radius = 0.196561
+
+[node name="PickableObject" type="RigidBody3D"]
+collision_layer = 4
+collision_mask = 196615
+freeze_mode = 1
+script = ExtResource("1_byrfx")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0170102, 0.179551, 0.0132301)
+shape = SubResource("CylinderShape3D_r80f3")
+
+[node name="Sketchfab_Scene" parent="." instance=ExtResource("2_as3i3")]

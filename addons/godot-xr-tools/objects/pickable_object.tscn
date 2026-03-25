@@ -1,0 +1,14 @@
+[gd_scene load_steps=4 format=3 uid="uid://dipfsbhilbipa"]
+
+[ext_resource type="PackedScene" uid="uid://c8l60rnugru40" path="res://addons/godot-xr-tools/objects/pickable.tscn" id="1_15fdb"]
+[ext_resource type="PackedScene" uid="uid://gc86hjajuxrl" path="res://cup_of_coffee.glb" id="2_ugjci"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_a16bi"]
+
+[node name="PickableObject" instance=ExtResource("1_15fdb")]
+
+[node name="CollisionShape3D" parent="." index="0"]
+shape = SubResource("CapsuleShape3D_a16bi")
+
+[node name="Sketchfab_Scene2" parent="." index="1" instance=ExtResource("2_ugjci")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0846792, 0, 0.155004)
