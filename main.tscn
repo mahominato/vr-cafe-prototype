@@ -54,7 +54,7 @@ shape = SubResource("ConcavePolygonShape3D_ojwb1")
 
 [node name="OmniLight3D" type="OmniLight3D" parent="cafe"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.183709, 3.25136, 1.37879)
-light_energy = 2.778
+light_energy = 2.334
 
 [node name="OmniLight3D2" type="OmniLight3D" parent="cafe"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.389065, 3.25136, -1.24852)
